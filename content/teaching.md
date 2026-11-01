@@ -14,3 +14,4 @@ in_menu = false
 - [Recitation 4](/teaching/21237_f26_reci_4.pdf): The universal property of quotients, the abelianization, and automorphisms of the symmetric group.
 - [Recitation 5](/teaching/21237_f26_reci_5.pdf): Proofs of the Sylow theorems, the Frattini argument, an exotic copy of S<sub>5</sub> in S<sub>6</sub>, and internal direct products.
 - [Recitation 6](/teaching/21237_f26_reci_6.pdf): Chief series, the structure of minimal normal subgroups, and the Schur-Zassenhaus theorem for solvable groups.
+- [Recitation 7](/teaching/21237_f26_reci_7.pdf): Hall's theorem, equivalent characterizations of nilpotent groups, and the Frattini subgroup.
