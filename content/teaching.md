@@ -16,3 +16,4 @@ in_menu = false
 - [Recitation 6](/teaching/21237_f26_reci_6.pdf): Chief series, the structure of minimal normal subgroups, and the Schur-Zassenhaus theorem for solvable groups.
 - [Recitation 7](/teaching/21237_f26_reci_7.pdf): Hall's theorem, equivalent characterizations of nilpotent groups, and the Frattini subgroup.
 - [Recitation 8](/teaching/21237_f26_reci_8.pdf): Introduction to categories, functors, and limits.
+- [Recitation 9](/teaching/21237_f26_reci_9.pdf): Natural transformations and adjoints
