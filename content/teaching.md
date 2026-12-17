@@ -18,3 +18,4 @@ in_menu = false
 - [Recitation 8](/teaching/21237_f26_reci_8.pdf): Introduction to categories, functors, and limits.
 - [Recitation 9](/teaching/21237_f26_reci_9.pdf): Natural transformations and adjoints.
 - [Recitation 10](/teaching/21237_f26_reci_10.pdf): Miscellaneous ring theory.
+- [Recitation 11](/teaching/21237_f26_reci_11.pdf): The nilradical, prime avoidance, the Jacobson radical.
