@@ -49,13 +49,12 @@ Here are my course schedules per semester, with classes I really liked highlight
 - <color val="red">Extracurriculars:</color> AB Tech (Finance Chair), Spring Carnival Committee (Asst. Head of Operations), 15251 TA, SCS Day Planning Committee
 
 ### Junior Fall (F26)
-- 15312: Foundations of Programming Languages with Prof. Bob Harper
-- 15440: Distributed Systems with Prof. Charlie Garrod
-- 15445: Database Systems with Prof. Andrew Pavlo
-- 18341: Logic Design and Verification with Prof. Bill Nace
-- 21801: Advanced Topics in Discrete Mathematics: Polytopes with Prof. Florian Frick
+- <a href="#15312">15312</a>: Foundations of Programming Languages with Prof. Bob Harper
+- <a href="#15440">15440</a>: Distributed Systems with Prof. Charlie Garrod
+- <a href="#15445">15445</a>: Database Systems with Prof. Jignesh Patel
+- <a href="#18341">18341</a>: Logic Design and Verification with Prof. Bill Nace
+- <a href="#21801F26">21801</a>: Advanced Topics in Discrete Mathematics: Convex Geometry with Prof. Florian Frick
 - 88230: Human Intelligence and Human Stupidity with Prof. Danny Oppenheimer
-- 21632: <color val="yellow">Introduction to Differential Equations with Prof. Gautam Iyer</color>
 - <color val="red">Extracurriculars:</color> AB Tech (Finance Chair), Spring Carnival Committee (Head of Operations), 21237 TA
 
 ---
@@ -107,6 +106,12 @@ This class was my first course in systems. I'd gone into CMU knowing I wanted to
 
 I went into this class with a decent amount of math as my background, so my experience is highly atypical - I didn't find it very hard, and it wasn't as interesting or eye opening as it could have been because I'd been at least mildly exposed to most of the topics before. That being said, I had a ton of fun during the first third of the course with reductions, which I hadn't really seen in much depth before. After reductions, some of the homework assignments began to feel a bit pattern-matchy (again contributing to why I found this class easier than e.g. 15210). There were also a couple expositions that I had pedagogical disagreements with (the class is designed for computer scientests who may or may not be interested in theory, while my pedagogy is aimed much more for mathematicians who want to dabble in theoretical CS - which is probably the wrong one for the class). As someone who has continued to be involved with the course, I also know that both of these gripes have been addressed, and I'd rate the current class as both more interesting and more difficult compared to when I took it.
 
+### <a name="15312"></a> Foundations of Programming Languages (15312)
+
+<color val="red">Interestingness: 4/5, Difficulty: 3/5</color>
+
+I felt that this class was an excellent introduction to a lot of the ideas in PL theory. The concepts introduced are really interesting, and I definitely think they have shaped how I now view programming constructs. Prof. Harper is a really fun lecturer with a lot of opinions that made the class more enjoyable. Prof. Harper's textbook for the class is also amazing. The assignments for the class were definitely not the most enjoyable. A lot of the programmings consisted of implementing statics and dynamics for certian languages, which is trivial once one has written a typechecker from scratch in compilers. A nontrivial amount of the work was also figuring out the intended types in the starter code. Some programmings also involve writing in class-specific languages to get a sense of how different features are used, and the parsers and typecheckers don't have helpful error messages, which made these a pain. That being said, the assignments definitely did a good job at teaching me what they intended to teach me, so I can't argue with the results.
+
 ### <a name="15411"></a> Compiler Design (15411)
 
 <color val="red">Interestingness: 5-ε/5, Difficulty: 5/5</color>
@@ -115,11 +120,29 @@ Compilers are cool! I had a ton of fun designing and implementing a compiler in 
 
 Compilers also had the misfortune of being in the spring, which is when a lot of my extracurriculars get busy. Between extracurriculars and taking tapeout, my partner for the class was also kind of cooked, and so I probably ended up doing a bit more than 50% of the work. This led to some fun consequences such as cramming the entirety of lab 4 into 3 days and working on lab 5 during Dancers' Symposium.
 
+### <a name="15440"></a> Distributed Systems (15440)
+
+<color val="red">Interestingness: 3-ε/5, Difficulty: 3.5/5</color>
+
+To me, this class felt like a lot of presenting various distributed system algorithms. While there was a decent amount of discussion about tradeoffs between different approaches, I really didn't feel like I was learning *how* to design a distributed system, which I didn't enjoy. I do think that the knowledge one would gain from this class is valuable knowledge to have, and so maybe I'd enjoy a follow-up class more than this one. The programming assignments in this class were fairly enjoyable, since how you design your data structures is extremely open-ended. I definitely see why this is considered to be the "easy" systems elective, since it does make sense if you're just trying to take one class to graduate, but I do wish it had gone a bit deeper.
+
+### <a name="15445"></a> Database Systems (15445)
+
+<color val="red">Interestingness: 3/5, Difficulty: 3.5/5</color>
+
+I think I would have enjoyed this class a lot more had I not taken compilers first. The programming assignments don't leave much room for design decisions, as you're just implementing the provided API. A lot of the work is also just figuring out the existing functions and types in the provided starter code, which heavily takes away from the enjoyment of the assignments (especially in P3 and P4). That being said, I really enjoyed implementing a B+Tree for P2, probably because that was the assignment where these problems were the least prevelant. I found the content of the lectures to be pretty interesting, though fairly disjoint from the programmings (which is true of all systems classes I suppose). My semester also introduced a code review portion designed to make sure that you actually understand the code you're submitting, and I felt that both code reviews were very well-designed and effective at their purpose (i.e. anyone who did understand what they were doing in their code would have an easy time with the code review, but it required a good understanding of what was going on). I think I could've gotten a bit more out of this class had I chosen to do the leaderboard, but I had the misfortune of travelling every weekend a programming assignment was due. I definitely think this would be a good first systems class, as it really gets you thinking about the interaction between various layers of abstraction, which is really the benefit of these types of classes.
+
 ### <a name="18240"></a> Structure and Design of Digital Systems (18240)
 
 <color val="red">Interestingness: 3/5, Difficulty: 2/5</color>
 
 The winter before this semester, I got annoyed that CMU CS doesn't touch on hardware and decided to take matters into my own hands. At the end of this class, I had a solid basic understanding of how a computer is built out of basic logic gates and how assembly can actually run on a processor. It felt like the analog of 15122 but for hardware by peeling away a layer of abstraction, and so definitely was a bit paradigm-changing for me. Prof. Nace has a bit of a reputation for being hard and unreasonable, but in my experience I found him to be a good lecturer and quite reasonable (he's just also *fair*, you're not going to get special treatment without good reason). I do find myself having some pedagogical disagreements with him, though: he assigns so-called "drill" problems intended to be repetitive practice for the concepts, which I often felt was a waste of my time (the logic being that repetition is necessary for internalizing the ideas, which is true but I personally got a lot more from reasoning about why things were they way they were than from those problems). I also wish that we had spent half a lecture discussing how one actually builds a D flip-flop from combinational circuitry, since doing so demistifies so many things (e.g. how something actually changes on a clock edge, how hold time materializes) that were kind of just asserted.
+
+### <a name="18341"></a> Logic Design and Verification (18341)
+
+<color val="red">Interestingness: 3/5, Difficulty: 2/5</color>
+
+This class does exactly what it says on the tin: it teaches you about logic design and verification. But most of what it teaches you is logic verification through the various features of SystemVerilog. It's definitely important to know, and I'm glad I learned it, but I came into the class hoping to learn more about hardware design, and so the content was a bit disappointing for me. From the design side, this really just felt like *Handshaking: The Class*. However, the projects were a lot of fun, and there were a bunch of design decisions to be made there that I really enjoyed - and I think getting that experience is really the point of the course. NOC and USB especially were a lot of fun to think about how to reuse hardware and how to interface between modules. The homeworks were also much more enjoyable than the 18240 homeworks, since they made you think, but still not super enjoyable for me. Overall, I think there was just a mismatch between what I wanted to get out of the class and what the class actually covers, but I don't particularly regret taking it and I think the projects made it worth it for me.
 
 ---
 
@@ -172,6 +195,12 @@ Florian is hands down one of the best lecturers at CMU, and I highly recommend t
 <color val="red">Interestingness: 5/5, Difficulty: 4/5</color>
 
 Just like 21701, taking this class with Florian was an amazing experience. We focused a lot on the big ideas within the class, which meant that it was really easy to follow the intuition of what was going on, though it also meant that nailing down the details when doing homework became hard. The homework problems were consistently both challenging and interesting, and were probably my favorite assignments of the semester. The content is also extremely beautiful and rich, and I think something definitely worth seeing in your undergrad.
+
+### <a name="21801F26"></a> Advanced Topics in Discrete Math: Convex Geometry (21801)
+
+<color val="red">Interestingness: 4+ε/5, Difficulty: 2/5</color>
+
+As with all Florian classes, the lecturing was great. The content was also really fun for me, as we saw how to apply a wide range of ideas to a lot of different areas of math. I really enjoyed the various topics as well, and got a really good feel for how to effectively apply the foundational tools. The difficulty rating is because the only assessment was a final project, so the class doesn't take up too much time during the bulk of the semester. This was probably my favorite class during the semester I took it.
 
 ---
 
