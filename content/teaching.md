@@ -19,3 +19,4 @@ in_menu = false
 - [Recitation 9](/teaching/21237_f26_reci_9.pdf): Natural transformations and adjoints.
 - [Recitation 10](/teaching/21237_f26_reci_10.pdf): Miscellaneous ring theory.
 - [Recitation 11](/teaching/21237_f26_reci_11.pdf): The nilradical, prime avoidance, the Jacobson radical.
+- [Recitation 12](/teaching/21237_f26_reci_12.pdf): Exact sequences and their interaction with being Noetherian.
