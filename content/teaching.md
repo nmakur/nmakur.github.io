@@ -21,3 +21,4 @@ in_menu = false
 - [Recitation 11](/teaching/21237_f26_reci_11.pdf): The nilradical, prime avoidance, the Jacobson radical.
 - [Recitation 12](/teaching/21237_f26_reci_12.pdf): Exact sequences and their interaction with being Noetherian.
 - [Recitation 13](/teaching/21237_f26_reci_13.pdf): Localization, local properties, and Nakayama's lemma.
+- [Recitation 14](/teaching/21237_f26_reci_14.pdf): Applications of Nakayama's lemma, field extensions, and cyclotomic polynomials.
